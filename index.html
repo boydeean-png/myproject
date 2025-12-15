@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Головна сторінка</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {font-family: Arial, sans-serif; background:#f4f6f8; margin:0; color:#222;}
+    header {background:#1e293b; color:#fff; padding:20px; text-align:center;}
+    nav {background:#334155; padding:10px; text-align:center; position:sticky; top:0;}
+    nav a {color:#fff; margin:0 10px; text-decoration:none; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+    section {max-width:900px; margin:20px auto; background:#fff; padding:20px; border-radius:8px;}
+    .btn {display:inline-block; padding:12px 20px; color:#fff; border-radius:8px; text-decoration:none; font-weight:bold; transition: transform 0.2s, box-shadow 0.2s; margin:5px;}
+    .btn-blue {background:linear-gradient(135deg,#2563eb,#1d4ed8);}
+    .btn-blue:hover {transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.2);}
+    .btn-green {background:#22c55e;}
+    .btn-green:hover {background:#16a34a;}
+    .btn-js {padding:12px 20px; background:#f97316; color:#fff; border:none; border-radius:6px; cursor:pointer; margin:5px;}
+    footer {background:#1e293b; color:#fff; text-align:center; padding:15px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Посилання та кнопки</h1>
+</header>
+
+<nav>
+  <a href="#intro">Вступ</a>
+  <a href="#buttons">Попередні роботи</a>
+  <a href="#js">JavaScript</a>
+</nav>
+
+<section id="intro">
+  <h2>Вступ</h2>
+  <p>Приклад HTML-документа з кнопками на попередні роботи та кнопкою для JS.</p>
+</section>
+
+<section id="buttons">
+  <h2>Попередні роботи</h2>
+  <a class="btn btn-blue" href="https://boydeean-png.github.io/css-table/" target="_blank">Робота з CSS таблицею</a>
+  <a class="btn btn-green" href="https://boydeean-png.github.io/big/" target="_blank">Робота з великим обсягом тексту</a>
+</section>
+
+<section id="js">
+  <h2>JavaScript</h2>
+  <button class="btn-js" onclick="showMessage()">Запустити JS</button>
+</section>
+
+<footer>
+  <p>Навчальна робота HTML + CSS + JavaScript</p>
+</footer>
+
+<script>
+function showMessage() {
+  alert("JavaScript-функція працює!");
+}
+</script>
+
+</body>
+</html>
